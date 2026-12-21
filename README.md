@@ -72,7 +72,7 @@ The name of the first thing he described is the key to the next step. Remember t
    - [Plymouth Herald: "Spot the 'Nothing happened here' sign with a fascinating story"](https://www.plymouthherald.co.uk/news/history/spot-nothing-happened--something-1450921)
    - He looked up the date and found that a load of gunpowder barrels had accidentally caught fire.
 2. Place in the database: **John Spark House** – [hmdb.org/m.asp?m=123940](https://www.hmdb.org/m.asp?m=123940)
-3. From this came **Potato & Tobacco** → answer `potato`.
+3. He seems to be the fists person who described **Potato & Tobacco** → answer `potato`.
 
 <details>
 <summary>🔒 Show solution</summary>
