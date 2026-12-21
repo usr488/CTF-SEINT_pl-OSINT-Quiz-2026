@@ -87,7 +87,13 @@ The name of the first thing he described is the key to the next step. Remember t
 ## Step 4
 
 > **📋 Task:**
-> *(paste the task text here)*
+> *So, you found the potato! Let's move on then and travel along the northern segment of a fiber-optic system that has a name of a Greek deity of music. 
+We have to start our travel from a place a little to the north from the location we were exploring in the previous steps and go about 13 000 kilometers west along this system. 
+Our destination is in a big city that has a lot of great places. Let's pick a restaurant that serves a burger melt on grilled rye bread. 
+If you search for such text in a specific search engine, you'll find out you get only one result. And when you visit that place using a street view function in a popular search engine, you can also see the person that made the photo! 
+What color is the t-shirt that person is wearing? Use only the basic color name and add the number you can see on the newspaper laying on the nearby table, so the answer can look like:
+yellow999
+and turn it into an MD5 hash to go to the next step. *
 
 **Clue:** The Greek god of music is **Apollo**.
 
