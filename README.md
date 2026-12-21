@@ -1,5 +1,7 @@
 # OSINT Quiz 2026 – Writeup
 
+## Once again, thank you so much for putting this together and taking me on this trip around the world—it was a lot of fun!
+
 > **⚠️ Spoiler alert:** This document contains the full solutions (answer words and MD5 hashes) for
 > [`seintpl/osintquiz` – 2026](https://github.com/seintpl/osintquiz/tree/main/2026).
 > If you want to solve it yourself, stop reading here.
@@ -157,6 +159,9 @@ and turn it into an MD5 hash to go to the next step.*
 3. There is a photo from the **1940s** titled **"Meet me at the Zoo"** → the second word is "meet".
 4. (Small stumbling block: Google's captions suggested "all right"; after some trial and error `alright` was the one that worked.)
 
+![Screenshot Step 1](screenshots/step6.1.jpg)
+
+
 <details>
 <summary>🔒 Show solution</summary>
 
@@ -229,6 +234,3 @@ find out yourself ;-)
 
 ---
 
-
-
-Note: GitHub renders `<details>`/`<summary>` in `README.md`, issues, pull requests, discussions and wikis. The content is still visible in the HTML source and is indexed by GitHub and Google search – so the spoiler protection is visual, not cryptographic.
