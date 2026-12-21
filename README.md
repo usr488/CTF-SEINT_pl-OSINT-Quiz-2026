@@ -159,8 +159,9 @@ and turn it into an MD5 hash to go to the next step.*
 3. There is a photo from the **1940s** titled **"Meet me at the Zoo"** → the second word is "meet".
 4. (Small stumbling block: Google's captions suggested "all right"; after some trial and error `alright` was the one that worked.)
 
-![Screenshot Step 1](images/step6_1.png)
+![Me at the zoo – YouTube subtitle "All right, so here we are, in front of the elephants"](images/step6_1.png)
 
+*The video's subtitle spells it "All right" – the accepted answer word is `alright`.*
 
 <details>
 <summary>🔒 Show solution</summary>
@@ -168,14 +169,8 @@ and turn it into an MD5 hash to go to the next step.*
 - **Answer word:** `alright-meet`
 - **MD5:** `3efe97d934aea6344020930c120d77d7`
 
-</details>The place you explored has a vast history. Once there was even a concept to put a large structure along with the seals. You can see it on a historical map of this place in one of its magazines. Once you find the structure, take a look deeper into its history. Can you find her first name and the price paid by the people wanting to put her along with the seals?
-Turn the name into lowercase and link it together with the price (without the currency and the commas) using a hyphen, like:
+</details>
 
-name-123000
-
-and turn it into an MD5 hash. This is the pass to the next step.
-
----
 
 ## Step 7
 
