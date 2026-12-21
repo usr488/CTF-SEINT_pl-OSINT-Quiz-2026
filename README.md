@@ -132,7 +132,7 @@ remember to turn it into an MD5 hash.*
 2. Scrolled through the photos at the Murići photo spot: a phone photo of a song note
    *"blue maintain – the necks – unfold"*, taken at **16:04**, song length **15:22**, remaining time **5:37** → ends at **20:59**.
 
-   ![Murici Beach Song Foto](images/step5.png)
+  <p align="center"><img src="images/step5.png" alt="Murici Beach Song Foto" width="400"></p>
 
 
 <details>
