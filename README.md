@@ -87,21 +87,19 @@ The name of the first thing he described is the key to the next step. Remember t
 ## Step 4
 
 > **📋 Task:**
-> *So, you found the potato! Let's move on then and travel along the northern segment of a fiber-optic system that has a name of a Greek deity of music. 
-We have to start our travel from a place a little to the north from the location we were exploring in the previous steps and go about 13 000 kilometers west along this system. 
-Our destination is in a big city that has a lot of great places. Let's pick a restaurant that serves a burger melt on grilled rye bread. 
-If you search for such text in a specific search engine, you'll find out you get only one result. And when you visit that place using a street view function in a popular search engine, you can also see the person that made the photo! 
-What color is the t-shirt that person is wearing? Use only the basic color name and add the number you can see on the newspaper laying on the nearby table, so the answer can look like:
-yellow999
-and turn it into an MD5 hash to go to the next step. *
+> *(paste the task text here)*
 
 **Clue:** The Greek god of music is **Apollo**.
 
 **Approach:**
 1. [globalnetworkmap.vodafone.com](https://globalnetworkmap.vodafone.com/) → route **Bude → Shirley, NY, United States**.
-2. Shirley (NY) turned out to be a dead end; searching for "New York" led to *Lovely's Old Fashioned*, but the photo there was the wrong place.
-3. The actual hint pointed to **[alltext.nyc](https://alltext.nyc/)**.
-4. After that it was a simple Street View search.
+2. Shirley (NY) turned out to be a dead end. Searching for "New York" led to *Lovely's Old Fashioned* – but the photo there was the wrong place. It seems there really is a second burger shop in NY selling rye-bread burgers where the photographer is also in the picture. The newspaper didn't get me any further either – it just wasn't there – so I checked the hint for this step.
+
+   ![Lovely's Old Fashioned, 942 Ninth Ave, NYC – Google Maps photo](images/step4.png)
+
+   *The wrong lead: Lovely's Old Fashioned on Ninth Ave, with the Street View photographer visible in the window.*
+3. The actual hint pointed to **[alltext.nyc](https://alltext.nyc/)**; searching there led to the correct menu.
+4. After that it was a simple Street View search – the link on alltext.nyc even takes you straight there.
 
 <details>
 <summary>🔒 Show solution</summary>
@@ -110,6 +108,7 @@ and turn it into an MD5 hash to go to the next step. *
 - **MD5:** `924a3bb9ccd1f5674172680f8bd29d3a`
 
 </details>
+
 
 ---
 
