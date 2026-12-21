@@ -177,9 +177,7 @@ and turn it into an MD5 hash to go to the next step.*
 > **📋 Task:**
 > *The place you explored has a vast history. Once there was even a concept to put a large structure along with the seals. You can see it on a historical map of this place in one of its magazines. Once you find the structure, take a look deeper into its history. Can you find her first name and the price paid by the people wanting to put her along with the seals?
 Turn the name into lowercase and link it together with the price (without the currency and the commas) using a hyphen, like:
-
 name-123000
-
 and turn it into an MD5 hash. This is the pass to the next step.*
 
 **Clue:** Step 6 paved the way – the entry on the same zoo timeline page.
@@ -203,9 +201,7 @@ and turn it into an MD5 hash. This is the pass to the next step.*
 
 > **📋 Task:**
 > *The next clue was left in a strange format. Can you guess it?
-
 U+1F4CC@平成10年2月7日
-
 Turn the answer into lowercase and then into an MD5 hash.*
 
 **Approach:**
