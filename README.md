@@ -159,7 +159,7 @@ and turn it into an MD5 hash to go to the next step.*
 3. There is a photo from the **1940s** titled **"Meet me at the Zoo"** → the second word is "meet".
 4. (Small stumbling block: Google's captions suggested "all right"; after some trial and error `alright` was the one that worked.)
 
-![Screenshot Step 1](screenshots/step6.1.jpg)
+![Screenshot Step 1](images/step6.1.png)
 
 
 <details>
