@@ -125,12 +125,15 @@ The answer is the song’s album name (in lowercase) and length of the song writ
 whitealbum0123
 remember to turn it into an MD5 hash.*
 
-**Clue:** "a vast lake cut in half by the Albanian border" → **Lake Skadar / Skadarsko jezero** (there were three big lakes and one smaller one; the one split in half is Lake Skadar).
+**Clue:** "a vast lake cut in half by the Albanian border" → **Lake Skadar / Skadarsko jezero** (there were three big lakes and one smaller one; the one split in half is Lake Skadar - best guess ;-)).
 
 **Approach:**
 1. **Murići Beach** (found via Google) – the bridge mentioned is the bridge at **Rijeka Crnojevića**.
 2. Scrolled through the photos at the Murići photo spot: a phone photo of a song note
    *"blue maintain – the necks – unfold"*, taken at **16:04**, song length **15:22**, remaining time **5:37** → ends at **20:59**.
+
+   ![Murici Beach Song Foto](images/step5.png)
+
 
 <details>
 <summary>🔒 Show solution</summary>
